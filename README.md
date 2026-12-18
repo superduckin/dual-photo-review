@@ -1,6 +1,6 @@
 # 我已经彻底解决了 JPEG。
 
-> **整活声明**　这里是赛里木湖表征王（自封），正在串「浙大表征王」的 [JEPA 宣言](https://www.huxiu.com/article/4913514.html)。作者和当事人、浙大均无关联。下文唯一接受过同行评审的东西是那张车门，评审意见是「B 最烂」。
+> **整活声明**　这里是全画幅表征王（自封）[JEPA 宣言](https://www.huxiu.com/article/4913514.html)。作者和当事人、浙大均无关联。下文唯一接受过同行评审的东西是那张车门，评审意见是「B 最烂」。
 
 I have completely solved JPEG.
 
