@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>双库评片</title><style>/*REVIEW_CSS*/</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<strong class="brand"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/><circle cx="12" cy="12" r="5.2"/></svg>双库评片</strong>
+<div class="crumb"><span id="album"></span><span id="total"></span></div>
+<div class="flex"></div>
+<button id="gallery">图库</button>
+<button id="openChoices" class="primary">选择单 <b id="count">0</b></button>
+</div></header>
+<div class="wrap" id="notice" hidden></div>
+<main class="wrap">
+<div id="headline">
+<div><div class="eyebrow" id="file"></div><h1 id="title"></h1></div>
+<div class="pager"><button id="prev" aria-label="上一张">←</button><span id="pos"></span><button id="next" aria-label="下一张">→</button></div>
+</div>
+<div class="workspace">
+<div class="viewer">
+<div id="stage" data-mode="solo">
+<div class="pane" id="left"><canvas id="before"></canvas><span>原幅</span></div>
+<div class="pane" id="right"><canvas id="after"></canvas><span id="version">原幅 · 原色</span></div>
+<div id="busy" hidden>正在载入…</div>
+</div>
+<div class="tools"><div class="seg" id="modes">
+<button data-mode="solo">当前画面</button><button data-mode="pair">原幅对照</button><button data-mode="line">同框划分</button><button data-mode="mask">裁切边界</button>
+</div><button id="zoom">放大</button></div>
+<label class="slider" id="swipe" hidden>原色<input type="range" aria-label="划分原色和试色" id="wipe" min="0" max="100" value="50">试色</label>
+<div class="meta" id="meta"></div>
+<div class="tray" id="tray"></div>
+</div>
+<div class="panel">
+<div class="tabs" role="group" aria-label="评审与调整"><button data-tab="read">双库点评</button><button data-tab="try">选择效果</button><button data-tab="audit">取景复核</button></div>
+<section id="read"></section>
+<section id="try" hidden>
+<div class="minor">01　画幅</div><div class="seg" id="frames"></div><div class="caption" id="cost"></div>
+<div class="minor">02　调色方向</div><div id="looks"></div>
+<div id="tune"><label class="slider">力度<input id="strength" type="range" min="0" max="125" value="100" step="5"><output id="value"></output></label>
+<div id="lookNotes"></div></div>
+<label class="minor" for="note">给这版留句话</label><textarea id="note" rows="2" maxlength="2000" placeholder="例如，保留构图，减弱天空的冷色。"></textarea>
+<div class="actions"><button id="add" class="primary">加入选择单</button><button id="downloadPic">下载当前预览</button><button id="reset">还原</button></div>
+</section>
+<section id="audit" hidden></section>
+</div>
+</div>
+<footer><span>仅本机预览　·　原片保持不变　·　← → 翻片</span><button id="help">预览范围与保存方式</button></footer>
+</main>
+<dialog id="dialog"><div class="dialogHead"><strong id="dTitle"></strong><button aria-label="关闭" id="close">关闭 ×</button></div><div id="content"></div></dialog>
+<input type="file" accept=".json,application/json" id="import" hidden>
+<div role="status" id="status" hidden></div>
+<noscript>请在允许 JavaScript 的本机浏览器中打开本文件。</noscript>
+<script id="data" type="application/json">/*DATA*/</script>
+<script>/*ENGINE*/</script><script>/*REVIEW_APP*/</script>
+</body></html>

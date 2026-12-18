@@ -1,0 +1,164 @@
+{
+  "key": "23d723f018b5c9b57124fbf6673b684f38241fccbbc8af02802e9bbd84031b16",
+  "rows": [
+    {
+      "id": "0001",
+      "title": "",
+      "intent": "",
+      "protect": "",
+      "composition": {
+        "pages": [],
+        "strength": "",
+        "risk": "",
+        "advice": ""
+      },
+      "landscape": {
+        "steps": [],
+        "evidence": "",
+        "order": "",
+        "stop": ""
+      },
+      "pre": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [],
+      "looks": [
+        {
+          "id": "N",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "E",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "T",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "0002",
+      "title": "",
+      "intent": "",
+      "protect": "",
+      "composition": {
+        "pages": [],
+        "strength": "",
+        "risk": "",
+        "advice": ""
+      },
+      "landscape": {
+        "steps": [],
+        "evidence": "",
+        "order": "",
+        "stop": ""
+      },
+      "pre": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [],
+      "looks": [
+        {
+          "id": "N",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "E",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "T",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "0003",
+      "title": "",
+      "intent": "",
+      "protect": "",
+      "composition": {
+        "pages": [],
+        "strength": "",
+        "risk": "",
+        "advice": ""
+      },
+      "landscape": {
+        "steps": [],
+        "evidence": "",
+        "order": "",
+        "stop": ""
+      },
+      "pre": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "frames": [],
+      "looks": [
+        {
+          "id": "N",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "E",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        },
+        {
+          "id": "T",
+          "name": "",
+          "goal": "",
+          "cost": "",
+          "stop": "",
+          "layers": []
+        }
+      ]
+    }
+  ]
+}

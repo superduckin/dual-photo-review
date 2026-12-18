@@ -1,0 +1,98 @@
+{
+  "version": "1.0.0",
+  "sharp": "0.35.5",
+  "album": "样图",
+  "key": "23d723f018b5c9b57124fbf6673b684f38241fccbbc8af02802e9bbd84031b16",
+  "deep": false,
+  "photos": [
+    {
+      "id": "0001",
+      "name": "海岸.jpg",
+      "sha": "ecc3682d7db54f1e647f4f9af1a2b62eb9bc4f97f3829bd51edd26496f67c98e",
+      "w": 1536,
+      "h": 1012,
+      "source": "单帧图像",
+      "ori": 1,
+      "exif": "",
+      "proofSha": "42bb6e231bfa53786420b5266bf2ab27fcc4c868d503e8569ce146f3c213d417",
+      "size": [
+        1440,
+        949
+      ],
+      "stats": {
+        "p01": 21,
+        "p50": 126,
+        "p99": 243,
+        "rgbMean": [
+          121,
+          136,
+          138
+        ],
+        "pixels": 1366560,
+        "anyMax": 1360,
+        "pureWhite": 5,
+        "pureBlack": 0
+      }
+    },
+    {
+      "id": "0002",
+      "name": "神社步道.jpg",
+      "sha": "237652075bb1542c371ab5e89763fb06987db2ff4a469825215e329bbeea1b11",
+      "w": 1174,
+      "h": 1536,
+      "source": "单帧图像",
+      "ori": 1,
+      "exif": "",
+      "proofSha": "74d9b83d574b3b8fd184999b0e00adf796e4da95f7127b84a4d1911c1f0bb9ae",
+      "size": [
+        1101,
+        1440
+      ],
+      "stats": {
+        "p01": 9,
+        "p50": 53,
+        "p99": 232,
+        "rgbMean": [
+          75,
+          80,
+          70
+        ],
+        "pixels": 1585440,
+        "anyMax": 8,
+        "pureWhite": 0,
+        "pureBlack": 0
+      }
+    },
+    {
+      "id": "0003",
+      "name": "赛里木湖.jpg",
+      "sha": "31db10d37ad485dccbea118af4d9bfdf13052ad31fd080a4a1e08c887b2e1434",
+      "w": 1536,
+      "h": 1053,
+      "source": "单帧图像",
+      "ori": 1,
+      "exif": "",
+      "proofSha": "7f0df8b4abe0d066ed8545f16e1ef2b5ad13f1f4ce80e3fd3f4159af618a3ace",
+      "size": [
+        1440,
+        987
+      ],
+      "stats": {
+        "p01": 3,
+        "p50": 45,
+        "p99": 235,
+        "rgbMean": [
+          68,
+          89,
+          100
+        ],
+        "pixels": 1421280,
+        "anyMax": 470,
+        "pureWhite": 1,
+        "pureBlack": 52
+      }
+    }
+  ],
+  "errors": [],
+  "skipped": []
+}

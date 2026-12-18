@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>双库摄影工作流　/　开始使用</title>
+<style>
+:root{color-scheme:light;--bg:#f6f5f0;--fg:#1e3432;--guide:#506461;--line:#cfd8d0;--action:#0c655a;--rust:#a4481f}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:var(--bg);font:16px/1.8 "Microsoft YaHei","PingFang SC",sans-serif}
+main{width:min(91vw,1190px);margin:auto;padding:0 0 50px}
+a{color:var(--action);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--rust)}
+nav,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:20px}
+nav{height:72px;border-bottom:1px solid var(--line);font-size:14px}
+nav strong{letter-spacing:.08em}nav small{font:12px ui-monospace,monospace;letter-spacing:.12em}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-family:"Songti SC","STSong","SimSun",serif;letter-spacing:.025em}
+h1{font-size:clamp(36px,4.3vw,60px);line-height:1.3;font-weight:700;margin:12px 0 18px}
+h2{font-size:27px;margin-bottom:12px}
+small,.hint,figcaption,footer{font-size:13px;line-height:1.7;color:var(--guide)}
+.hero{display:grid;grid-template-columns: .96fr 1.2fr;gap:5%;align-items:center;padding:42px 0 38px}
+.hero p{max-width:29em;color:#405551}
+.k{color:var(--rust);font-size:13px;letter-spacing:.16em;font-weight:700}
+.hero img{display:block;width:100%;border-radius:4px}
+figcaption{display:flex;justify-content:space-between;gap:10px;margin-top:8px;flex-wrap:wrap}
+a.go{background:var(--action);color:#fff;border-radius:5px;text-decoration:none;display:inline-block;padding:11px 20px;font-weight:600;margin:24px 0 8px}
+a.go:hover{background:#184b43}
+.order{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;border-block:1px solid var(--line);padding:26px 0 31px}
+.order b{font-size:13px;letter-spacing:.14em;color:var(--rust);padding-right:12px}
+.order h3{font-size:19px;line-height:1.8;margin-bottom:7px}
+.order p{font-size:15px;color:#405551}
+.start{display:grid;grid-template-columns:1.17fr 1fr;gap:6%;padding-top:34px}
+.start p{font-size:15px;margin-bottom:14px}
+blockquote{background:#e5ede8;border-left:3px solid var(--action);padding:16px 20px;margin:12px 0 18px;overflow-wrap:anywhere}
+code{font:14px/1.7 Consolas,monospace;background:#e4eae5;color:#164e47;overflow-wrap:anywhere;padding:1px 4px;border-radius:3px}
+.links a{border-top:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:20px;text-decoration:none;padding:9px 0;font-size:15px}
+.links a:hover{text-decoration:underline}
+.links span{white-space:nowrap;color:var(--guide);font:12px/1.6 ui-monospace,monospace}
+details{margin:24px 0 12px;border-top:1px solid var(--line);padding-top:17px}
+summary{cursor:pointer;font-weight:600;color:var(--action)}
+details p{margin-top:13px;font-size:15px}
+footer{padding-top:18px;border-top:1px solid var(--line);margin-top:26px;align-items:start}
+@media(max-width:810px){.hero,.order,.start{grid-template-columns:1fr;gap:22px}.hero{padding:28px 0}.hero p{max-width:100%}nav{height:60px}footer{flex-direction:column;gap:6px}h1 br{display:none}h1{font-size:clamp(29px,6.2vw,38px)}}
+</style>
+</head>
+<body><main>
+<nav><strong>双库摄影工作流</strong><small>PHOTO REVIEW　/　1.0.0</small></nav>
+<section class="hero">
+<div><div class="k">摄影精讲笔记　×　风光后期九步流程</div>
+<h1>先选画幅，<br>再看颜色。</h1>
+<p>同一张照片可以有几种读法。先看重心和视线怎么走，再试自然、大胆与第三种表达。每个选择都能退回原幅原色。</p>
+<a class="go" href="示范项目/评片/review.html">打开三张样图试选　→</a>
+<div class="hint">海岸　/　神社步道　/　赛里木湖　 ·　离线交互</div></div>
+<figure><a href="示范项目/评片/review.html" aria-label="打开审阅示范"><img alt="从完整的车门弧线与后视镜望向赛里木湖" src="示范项目/评片/proofs/0003.jpg"></a>
+<figcaption><span>03　赛里木湖 · 原幅</span><a href="dual-photo-review/references/样图_风光赏析/赛里木湖_三种裁切对比.png">为什么舍弃 B　↗</a></figcaption></figure>
+</section>
+<div class="order">
+<section><h3><b>01</b>读两套判断</h3><p>左侧看原图，右侧读构图与后期各自的证据。打开“取景复核”，看一次裁切如何影响重心、路径、负空间和结构。</p></section>
+<section><h3><b>02</b>试几个版本</h3><p>在“选择效果”里先用原色比较取景，再保持画幅不动切换调色。拖动力度或“同框划分”滑杆，看变化发生在哪里。</p></section>
+<section><h3><b>03</b>留下喜欢的</h3><p>可下载当前预览，也可给多版留备注、加入选择单。翻片前先加入，关页前导出 JSON。把选择单交回原评片项目就能批量拼版。</p></section>
+</div>
+<div class="start">
+<section><h2>换成自己的图库</h2>
+<p>在装有技能的项目里，替换下方的路径，然后把这句话发给助手。</p>
+<blockquote>用 $dual-photo-review 评审「D:\照片\我的图库」下全部照片。分别给出两套判断，保留原幅和多种风格，让我在本机选择。</blockquote>
+<p>已看完审阅页，也可以直接用照片编号、画幅、风格和力度点选。</p>
+<blockquote>示范项目的 0003，我要原幅自然版 100% 和 C 画幅大胆版 85%，拼在一起看。</blockquote>
+<p class="hint">口述和选择单二选一即可。操作页的 N 是自然，E 是大胆，T 是另一种表达。K 保留原幅，O 保留原色。</p>
+</section>
+<section class="links"><h2>随包资料</h2>
+<a href="dual-photo-review/references/审美基准.md">审美基准与裁后四项检查<span>MD ↗</span></a>
+<a href="dual-photo-review/references/陶元元摄影研习/摄影精讲笔记.html">摄影精讲笔记 · 图文版<span>HTML ↗</span></a>
+<a href="dual-photo-review/references/陶元元摄影研习/摄影精讲笔记.pdf">摄影精讲笔记 · 30 页原稿<span>PDF ↗</span></a>
+<a href="dual-photo-review/references/BV14K411H7yQ_风光摄影后期九步流程_待审阅.md">风光九步全文与新图诊断<span>MD ↗</span></a>
+<a href="dual-photo-review/SKILL.md">助手的工作步骤<span>SKILL ↗</span></a>
+<a href="dual-photo-review/references/操作与配方.md">命令、参数与版本重放<span>MD ↗</span></a>
+<a href="示范项目/评片/review.json">三张照片的完整决策与局部参数<span>JSON ↗</span></a>
+<a href="SHA256SUMS.txt">文件完整性清单<span>SHA-256 ↗</span></a>
+</section>
+</div>
+<details open><summary>在另一个项目或电脑上使用</summary>
+<p>先完整解压。仅体验示范可直接打开 <code>示范项目/评片/review.html</code>。要在新图库上评片，把整个 <code>dual-photo-review</code> 文件夹放到目标项目的 <code>.agents/skills/</code> 下，开启新会话。也可以让助手直接读取解压目录里的 <code>dual-photo-review/SKILL.md</code> 并按它操作。</p>
+<p>逐图判断由能看图的助手完成。制作新图库与批量拼版使用 Node.js 和 sharp，详见操作说明。已生成的审阅页自带底图和代码，在本机切换效果无需再次调用模型。换设备要重放收藏，请一并带走评片目录与导出的选择单。</p>
+</details>
+<details><summary>预览能判断什么</summary>
+<p>预览用于比较构图、明暗、色彩和大范围局部取舍。图库只读，预览取自实际底图，未重绘物体。RAW 读取相机内嵌 JPEG 时会明确标注。取样和自动选区是近似，正式显影、细致修补及成品锐化应在原始文件上另行核实。</p>
+<p>每份评片按场景重新判断。保留底图、评片记录和选择单可以重放同一配方，换照片后不会自动套用三张样图的颜色。</p>
+</details>
+<footer><span>本包包含三张样图副本、课程笔记和讨论示例，转发前请核对分享范围。</span><span>本机预览　·　源文件只读</span></footer>
+</main></body></html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "双库评片与试色"
+  short_description: "结合摄影笔记与风光九步流程逐张评片，按选择在本机预览裁切与调色"
+  default_prompt: "用 $dual-photo-review 评审我指定的图库，给出多样的构图与调色建议，按我的选择预览。"

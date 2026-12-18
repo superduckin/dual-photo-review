@@ -1,0 +1,21 @@
+{
+  "name": "dual-photo-review-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local preview tools for the dual-photo-review skill",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "test": "node selftest.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.5"
+  },
+  "overrides": {
+    "@img/colour": "1.1.0",
+    "detect-libc": "2.1.2",
+    "semver": "7.8.5"
+  }
+}
